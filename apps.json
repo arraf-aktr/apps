@@ -1,0 +1,38 @@
+[
+  {
+    "id": "quiz",
+    "name": "أسئلة وأجوبة",
+    "desc": "أسئلة عربي وإنجليزي، كوينز، وكود تلعب بيه مع صاحبك.",
+    "icon_url": "",
+    "apk_url": "https://github.com/arraf-aktr/quiz-game/releases/download/v83/quiz-v83.apk",
+    "versionCode": 83,
+    "order": 1
+  },
+  {
+    "id": "tug",
+    "name": "شد الحبل",
+    "desc": "نفس الأسئلة بس أسرع: كل إجابة صح بتشد الحبل ناحيتك.",
+    "icon_url": "",
+    "apk_url": "",
+    "versionCode": 0,
+    "order": 2
+  },
+  {
+    "id": "phone-doctor",
+    "name": "دكتور فون",
+    "desc": "برنامج الكمبيوتر لنقل الملفات بين الموبايل والكمبيوتر.",
+    "icon_url": "",
+    "apk_url": "https://github.com/arraf-aktr/quiz-game/releases/download/v80/PhoneDoctor-v1.zip",
+    "versionCode": 1,
+    "order": 3
+  },
+  {
+    "id": "quiz-pc",
+    "name": "أسئلة وأجوبة — كمبيوتر",
+    "desc": "نفس اللعبة على ويندوز، للي بيحب يلعب على الكمبيوتر.",
+    "icon_url": "",
+    "apk_url": "https://github.com/arraf-aktr/quiz-game/releases/download/v80/QuizGame-PC.zip",
+    "versionCode": 1,
+    "order": 4
+  }
+]
