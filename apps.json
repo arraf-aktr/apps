@@ -13,7 +13,8 @@
     "name": "شد الحبل",
     "desc": "نفس الأسئلة بس أسرع: كل إجابة صح بتشد الحبل ناحيتك.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/tug.png",
-    "apk_url": "https://github.com/arraf-aktr/tug-game/releases/download/v1/tug-v1.apk",
+    "apk_url": "",
+    "apk_url_locked": "https://github.com/arraf-aktr/tug-game/releases/download/v1/tug-v1.apk",
     "versionCode": 1,
     "order": 2
   },
@@ -40,7 +41,8 @@
     "name": "لعبة الذاكرة",
     "desc": "اقلب الكروت ولاقي كل الأزواج.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/memory.png",
-    "apk_url": "https://github.com/arraf-aktr/memory-game/releases/download/v1/memory-v1.apk",
+    "apk_url": "",
+    "apk_url_locked": "https://github.com/arraf-aktr/memory-game/releases/download/v1/memory-v1.apk",
     "versionCode": 1,
     "order": 5
   },
@@ -49,7 +51,8 @@
     "name": "خمن الصورة",
     "desc": "صورة مقرّبة قوي… خمّن هي إيه.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/photo.png",
-    "apk_url": "https://github.com/arraf-aktr/photo-game/releases/download/v1/photo-v1.apk",
+    "apk_url": "",
+    "apk_url_locked": "https://github.com/arraf-aktr/photo-game/releases/download/v1/photo-v1.apk",
     "versionCode": 1,
     "order": 6
   },
@@ -58,7 +61,8 @@
     "name": "مين أنا",
     "desc": "تلميحات عن شخصية مشهورة… خمّن مين.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/whoami.png",
-    "apk_url": "https://github.com/arraf-aktr/whoami-game/releases/download/v1/whoami-v1.apk",
+    "apk_url": "",
+    "apk_url_locked": "https://github.com/arraf-aktr/whoami-game/releases/download/v1/whoami-v1.apk",
     "versionCode": 1,
     "order": 7
   },
@@ -67,7 +71,8 @@
     "name": "تحدي العيلة",
     "desc": "فريقين على موبايل واحد، أسئلة واللي يجاوب أسرع يكسب.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/family.png",
-    "apk_url": "https://github.com/arraf-aktr/family-game/releases/download/v1/family-v1.apk",
+    "apk_url": "",
+    "apk_url_locked": "https://github.com/arraf-aktr/family-game/releases/download/v1/family-v1.apk",
     "versionCode": 1,
     "order": 8
   },
@@ -76,7 +81,8 @@
     "name": "الأرقام والحساب",
     "desc": "٦٠ ثانية، حل أكبر عدد من عمليات الجمع والطرح والضرب.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/math.png",
-    "apk_url": "https://github.com/arraf-aktr/math-game/releases/download/v1/math-v1.apk",
+    "apk_url": "",
+    "apk_url_locked": "https://github.com/arraf-aktr/math-game/releases/download/v1/math-v1.apk",
     "versionCode": 1,
     "order": 9
   },
@@ -85,7 +91,8 @@
     "name": "الأعلام والخرايط",
     "desc": "بيطلعلك علم… اختار اسم من أربع اختيارات.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/flags.png",
-    "apk_url": "https://github.com/arraf-aktr/flags-game/releases/download/v1/flags-v1.apk",
+    "apk_url": "",
+    "apk_url_locked": "https://github.com/arraf-aktr/flags-game/releases/download/v1/flags-v1.apk",
     "versionCode": 1,
     "order": 10
   },
@@ -94,7 +101,8 @@
     "name": "لعبة الكلمات",
     "desc": "شوف الصورة وكوّن اسمها من الحروف قبل ما الوقت يخلص.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/words.png",
-    "apk_url": "https://github.com/arraf-aktr/words-game/releases/download/v1/words-v1.apk",
+    "apk_url": "",
+    "apk_url_locked": "https://github.com/arraf-aktr/words-game/releases/download/v1/words-v1.apk",
     "versionCode": 1,
     "order": 11
   },
@@ -103,7 +111,8 @@
     "name": "خمّن الصوت",
     "desc": "اسمع صوت الحيوان واختار اسمه.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/sound.png",
-    "apk_url": "https://github.com/arraf-aktr/sound-game/releases/download/v1/sound-v1.apk",
+    "apk_url": "",
+    "apk_url_locked": "https://github.com/arraf-aktr/sound-game/releases/download/v1/sound-v1.apk",
     "versionCode": 1,
     "order": 12
   },
@@ -112,7 +121,8 @@
     "name": "الألغاز",
     "desc": "ألغاز كلامية وإجابة باختيار من متعدد.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/riddles.png",
-    "apk_url": "https://github.com/arraf-aktr/riddle-game/releases/download/v1/riddles-v1.apk",
+    "apk_url": "",
+    "apk_url_locked": "https://github.com/arraf-aktr/riddle-game/releases/download/v1/riddles-v1.apk",
     "versionCode": 1,
     "order": 13
   }
