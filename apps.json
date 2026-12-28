@@ -3,7 +3,7 @@
     "id": "quiz",
     "name": "أسئلة وأجوبة",
     "desc": "أسئلة عربي وإنجليزي، كوينز، وكود تلعب بيه مع صاحبك.",
-    "icon_url": "",
+    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/quiz.png",
     "apk_url": "https://github.com/arraf-aktr/quiz-game/releases/download/v84/quiz-v84.apk",
     "versionCode": 84,
     "order": 1
@@ -21,7 +21,7 @@
     "id": "phone-doctor",
     "name": "دكتور فون",
     "desc": "برنامج الكمبيوتر لنقل الملفات بين الموبايل والكمبيوتر.",
-    "icon_url": "",
+    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/phone-doctor.png",
     "apk_url": "https://github.com/arraf-aktr/quiz-game/releases/download/v80/PhoneDoctor-v1.zip",
     "versionCode": 1,
     "order": 3
@@ -30,7 +30,7 @@
     "id": "quiz-pc",
     "name": "أسئلة وأجوبة — كمبيوتر",
     "desc": "نفس اللعبة على ويندوز، للي بيحب يلعب على الكمبيوتر.",
-    "icon_url": "",
+    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/quiz-pc.png",
     "apk_url": "https://github.com/arraf-aktr/quiz-game/releases/download/v80/QuizGame-PC.zip",
     "versionCode": 1,
     "order": 4
