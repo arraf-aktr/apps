@@ -4,8 +4,8 @@
     "name": "أسئلة وأجوبة",
     "desc": "أسئلة عربي وإنجليزي، كوينز، وكود تلعب بيه مع صاحبك.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/quiz.png",
-    "apk_url": "https://github.com/arraf-aktr/quiz-game/releases/download/v85/quiz-v85.apk",
-    "versionCode": 85,
+    "apk_url": "https://github.com/arraf-aktr/quiz-game/releases/download/v86/quiz-v86.apk",
+    "versionCode": 86,
     "order": 1
   },
   {
@@ -23,7 +23,8 @@
     "name": "دكتور فون",
     "desc": "برنامج الكمبيوتر لنقل الملفات بين الموبايل والكمبيوتر.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/phone-doctor.png",
-    "apk_url": "https://github.com/arraf-aktr/quiz-game/releases/download/v80/PhoneDoctor-v1.zip",
+    "apk_url": "",
+    "apk_url_locked": "https://github.com/arraf-aktr/quiz-game/releases/download/v80/PhoneDoctor-v1.zip",
     "versionCode": 1,
     "order": 3
   },
@@ -32,7 +33,8 @@
     "name": "أسئلة وأجوبة — كمبيوتر",
     "desc": "نفس اللعبة على ويندوز، للي بيحب يلعب على الكمبيوتر.",
     "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/quiz-pc.png",
-    "apk_url": "https://github.com/arraf-aktr/quiz-game/releases/download/v80/QuizGame-PC.zip",
+    "apk_url": "",
+    "apk_url_locked": "https://github.com/arraf-aktr/quiz-game/releases/download/v80/QuizGame-PC.zip",
     "versionCode": 1,
     "order": 4
   },
