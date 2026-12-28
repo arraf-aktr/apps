@@ -34,5 +34,41 @@
     "apk_url": "https://github.com/arraf-aktr/quiz-game/releases/download/v80/QuizGame-PC.zip",
     "versionCode": 1,
     "order": 4
+  },
+  {
+    "id": "memory",
+    "name": "لعبة الذاكرة",
+    "desc": "اقلب الكروت ولاقي كل الأزواج.",
+    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/memory.png",
+    "apk_url": "https://github.com/arraf-aktr/memory-game/releases/download/v1/memory-v1.apk",
+    "versionCode": 1,
+    "order": 5
+  },
+  {
+    "id": "photo",
+    "name": "خمن الصورة",
+    "desc": "صورة مقرّبة قوي… خمّن هي إيه.",
+    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/photo.png",
+    "apk_url": "https://github.com/arraf-aktr/photo-game/releases/download/v1/photo-v1.apk",
+    "versionCode": 1,
+    "order": 6
+  },
+  {
+    "id": "whoami",
+    "name": "مين أنا",
+    "desc": "تلميحات عن شخصية مشهورة… خمّن مين.",
+    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/whoami.png",
+    "apk_url": "https://github.com/arraf-aktr/whoami-game/releases/download/v1/whoami-v1.apk",
+    "versionCode": 1,
+    "order": 7
+  },
+  {
+    "id": "family",
+    "name": "تحدي العيلة",
+    "desc": "فريقين على موبايل واحد، أسئلة واللي يجاوب أسرع يكسب.",
+    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/family.png",
+    "apk_url": "https://github.com/arraf-aktr/family-game/releases/download/v1/family-v1.apk",
+    "versionCode": 1,
+    "order": 8
   }
 ]
