@@ -1,131 +1,362 @@
 [
-  {
-    "id": "quiz",
-    "name": "أسئلة وأجوبة",
-    "desc": "أسئلة عربي وإنجليزي، كوينز، وكود تلعب بيه مع صاحبك.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/quiz.png",
-    "apk_url": "https://github.com/arraf-aktr/quiz-game/releases/download/v88/quiz-v88.apk",
-    "versionCode": 88,
-    "order": 1
-  },
-  {
-    "id": "tug",
-    "name": "شد الحبل",
-    "desc": "نفس الأسئلة بس أسرع: كل إجابة صح بتشد الحبل ناحيتك.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/tug.png",
-    "apk_url": "",
-    "apk_url_locked": "https://github.com/arraf-aktr/tug-game/releases/download/v1/tug-v1.apk",
-    "versionCode": 1,
-    "order": 2
-  },
-  {
-    "id": "phone-doctor",
-    "name": "دكتور فون",
-    "desc": "برنامج الكمبيوتر لنقل الملفات بين الموبايل والكمبيوتر.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/phone-doctor.png",
-    "apk_url": "",
-    "apk_url_locked": "https://github.com/arraf-aktr/quiz-game/releases/download/v80/PhoneDoctor-v1.zip",
-    "versionCode": 1,
-    "order": 3
-  },
-  {
-    "id": "quiz-pc",
-    "name": "أسئلة وأجوبة — كمبيوتر",
-    "desc": "نفس اللعبة على ويندوز، للي بيحب يلعب على الكمبيوتر.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/quiz-pc.png",
-    "apk_url": "",
-    "apk_url_locked": "https://github.com/arraf-aktr/quiz-game/releases/download/v80/QuizGame-PC.zip",
-    "versionCode": 1,
-    "order": 4
-  },
-  {
-    "id": "memory",
-    "name": "لعبة الذاكرة",
-    "desc": "اقلب الكروت ولاقي كل الأزواج.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/memory.png",
-    "apk_url": "",
-    "apk_url_locked": "https://github.com/arraf-aktr/memory-game/releases/download/v1/memory-v1.apk",
-    "versionCode": 1,
-    "order": 5
-  },
-  {
-    "id": "photo",
-    "name": "خمن الصورة",
-    "desc": "صورة مقرّبة قوي… خمّن هي إيه.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/photo.png",
-    "apk_url": "",
-    "apk_url_locked": "https://github.com/arraf-aktr/photo-game/releases/download/v1/photo-v1.apk",
-    "versionCode": 1,
-    "order": 6
-  },
-  {
-    "id": "whoami",
-    "name": "مين أنا",
-    "desc": "تلميحات عن شخصية مشهورة… خمّن مين.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/whoami.png",
-    "apk_url": "",
-    "apk_url_locked": "https://github.com/arraf-aktr/whoami-game/releases/download/v1/whoami-v1.apk",
-    "versionCode": 1,
-    "order": 7
-  },
-  {
-    "id": "family",
-    "name": "تحدي العيلة",
-    "desc": "فريقين على موبايل واحد، أسئلة واللي يجاوب أسرع يكسب.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/family.png",
-    "apk_url": "",
-    "apk_url_locked": "https://github.com/arraf-aktr/family-game/releases/download/v1/family-v1.apk",
-    "versionCode": 1,
-    "order": 8
-  },
-  {
-    "id": "math",
-    "name": "الأرقام والحساب",
-    "desc": "٦٠ ثانية، حل أكبر عدد من عمليات الجمع والطرح والضرب.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/math.png",
-    "apk_url": "",
-    "apk_url_locked": "https://github.com/arraf-aktr/math-game/releases/download/v1/math-v1.apk",
-    "versionCode": 1,
-    "order": 9
-  },
-  {
-    "id": "flags",
-    "name": "الأعلام والخرايط",
-    "desc": "بيطلعلك علم… اختار اسم من أربع اختيارات.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/flags.png",
-    "apk_url": "",
-    "apk_url_locked": "https://github.com/arraf-aktr/flags-game/releases/download/v1/flags-v1.apk",
-    "versionCode": 1,
-    "order": 10
-  },
-  {
-    "id": "words",
-    "name": "لعبة الكلمات",
-    "desc": "شوف الصورة وكوّن اسمها من الحروف قبل ما الوقت يخلص.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/words.png",
-    "apk_url": "",
-    "apk_url_locked": "https://github.com/arraf-aktr/words-game/releases/download/v1/words-v1.apk",
-    "versionCode": 1,
-    "order": 11
-  },
-  {
-    "id": "sound",
-    "name": "خمّن الصوت",
-    "desc": "اسمع صوت الحيوان واختار اسمه.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/sound.png",
-    "apk_url": "",
-    "apk_url_locked": "https://github.com/arraf-aktr/sound-game/releases/download/v1/sound-v1.apk",
-    "versionCode": 1,
-    "order": 12
-  },
-  {
-    "id": "riddles",
-    "name": "الألغاز",
-    "desc": "ألغاز كلامية وإجابة باختيار من متعدد.",
-    "icon_url": "https://raw.githubusercontent.com/arraf-aktr/apps/main/icons/riddles.png",
-    "apk_url": "",
-    "apk_url_locked": "https://github.com/arraf-aktr/riddle-game/releases/download/v1/riddles-v1.apk",
-    "versionCode": 1,
-    "order": 13
-  }
+ {
+  "id": "quiz",
+  "name": "أسئلة وأجوبة",
+  "desc": "أسئلة عربي وإنجليزي، كوينز، وكود تلعب بيه مع صاحبك.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/quiz.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/quiz-latest.apk",
+  "versionCode": 131,
+  "order": 1
+ },
+ {
+  "id": "tug",
+  "name": "شد الحبل",
+  "desc": "نفس الأسئلة بس أسرع: كل إجابة صح بتشد الحبل ناحيتك.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/tug.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/tug-latest.apk",
+  "versionCode": 8,
+  "order": 2
+ },
+ {
+  "id": "phone-doctor",
+  "name": "دكتور فون",
+  "desc": "برنامج الكمبيوتر لنقل الملفات بين الموبايل والكمبيوتر.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/doc.png",
+  "apk_url": "",
+  "versionCode": 1,
+  "order": 3
+ },
+ {
+  "id": "quiz-pc",
+  "name": "أسئلة وأجوبة — كمبيوتر",
+  "desc": "نفس اللعبة على ويندوز، للي بيحب يلعب على الكمبيوتر.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/pc.png",
+  "apk_url": "",
+  "versionCode": 80,
+  "order": 4
+ },
+ {
+  "id": "memory",
+  "name": "لعبة الذاكرة",
+  "desc": "اقلب الكروت ولاقي كل الأزواج.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/memory.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/memory-latest.apk",
+  "versionCode": 7,
+  "order": 5
+ },
+ {
+  "id": "photo",
+  "name": "خمن الصورة",
+  "desc": "صورة مقرّبة قوي… خمّن هي إيه.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/photo.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/photo-latest.apk",
+  "versionCode": 8,
+  "order": 6
+ },
+ {
+  "id": "whoami",
+  "name": "مين أنا",
+  "desc": "تلميحات عن شخصية مشهورة… خمّن مين.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/whoami.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/whoami-latest.apk",
+  "versionCode": 9,
+  "order": 7
+ },
+ {
+  "id": "family",
+  "name": "تحدي العيلة",
+  "desc": "فريقين على موبايل واحد، أسئلة واللي يجاوب أسرع يكسب.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/family.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/family-latest.apk",
+  "versionCode": 10,
+  "order": 8
+ },
+ {
+  "id": "math",
+  "name": "الأرقام والحساب",
+  "desc": "٦٠ ثانية، حل أكبر عدد من عمليات الجمع والطرح والضرب.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/math.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/math-latest.apk",
+  "versionCode": 6,
+  "order": 9
+ },
+ {
+  "id": "flags",
+  "name": "الأعلام والخرايط",
+  "desc": "بيطلعلك علم… اختار اسم من أربع اختيارات.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/flags.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/flags-latest.apk",
+  "versionCode": 6,
+  "order": 10
+ },
+ {
+  "id": "words",
+  "name": "لعبة الكلمات",
+  "desc": "شوف الصورة وكوّن اسمها من الحروف قبل ما الوقت يخلص.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/words.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/words-latest.apk",
+  "versionCode": 7,
+  "order": 11
+ },
+ {
+  "id": "sound",
+  "name": "خمّن الصوت",
+  "desc": "اسمع صوت الحيوان واختار اسمه.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/sound.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/sound-latest.apk",
+  "versionCode": 6,
+  "order": 12
+ },
+ {
+  "id": "riddles",
+  "name": "الألغاز",
+  "desc": "ألغاز كلامية وإجابة باختيار من متعدد.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/riddles.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/riddles-latest.apk",
+  "versionCode": 10,
+  "order": 13
+ },
+ {
+  "id": "quran",
+  "name": "قرآنك في جيبك",
+  "desc": "المصحف الشريف في جيبك.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/quran.png",
+  "apk_url": "",
+  "versionCode": 5,
+  "order": 14
+ },
+ {
+  "id": "bible",
+  "name": "إنجيلك في جيبك",
+  "desc": "الكتاب المقدس في جيبك.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/bible.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 15
+ },
+ {
+  "id": "hisn",
+  "name": "حصن المسلم",
+  "desc": "أذكار اليوم والليلة في جيبك.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/hisn.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 16
+ },
+ {
+  "id": "psalms",
+  "name": "مزامير",
+  "desc": "المزامير وقراءة يومية.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/psalms.png",
+  "apk_url": "",
+  "versionCode": 1,
+  "order": 17
+ },
+ {
+  "id": "fatorty",
+  "name": "فاتورتي",
+  "desc": "فاتورة الكهرباء والغاز في مكان واحد.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/fatorty.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 18
+ },
+ {
+  "id": "arabeyti",
+  "name": "عربيتي",
+  "desc": "صيانة العربية وتذكير المواعيد.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/arabeyti.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 19
+ },
+ {
+  "id": "benzine",
+  "name": "حاسبة البنزين",
+  "desc": "احسب مصاريف البنزين لكل مشوار.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/benzine.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 20
+ },
+ {
+  "id": "pregnancy",
+  "name": "متابعة الحمل",
+  "desc": "أسبوع بأسبوع لحد الولادة.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/pregnancy.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 21
+ },
+ {
+  "id": "growth",
+  "name": "نمو طفلي",
+  "desc": "طول ووزن طفلك وتطوره.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/growth.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 22
+ },
+ {
+  "id": "dawaya",
+  "name": "دوايا",
+  "desc": "تذكير الأدوية في وقتها.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/dawaya.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 23
+ },
+ {
+  "id": "pressure",
+  "name": "الضغط والسكر",
+  "desc": "تسجيل قياسات الضغط والسكر.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/pressure.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 24
+ },
+ {
+  "id": "water",
+  "name": "مياه",
+  "desc": "تذكير شرب الماء كل يوم.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/water.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 25
+ },
+ {
+  "id": "workout",
+  "name": "تمرين بيتك",
+  "desc": "تمارين بسيطة من غير جيم.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/workout.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 26
+ },
+ {
+  "id": "percent",
+  "name": "النسبة",
+  "desc": "حساب النسبة المئوية بسرعة.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/percent.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 27
+ },
+ {
+  "id": "gradebook",
+  "name": "دفتر المدرس",
+  "desc": "درجات الطلبة وحضورهم.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/gradebook.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 28
+ },
+ {
+  "id": "scan",
+  "name": "سكان",
+  "desc": "قراءة الباركود وQR.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/scan.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 29
+ },
+ {
+  "id": "kitchen",
+  "name": "المطبخ",
+  "desc": "مقادير الأكل وحساب الوصفات.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/kitchen.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 30
+ },
+ {
+  "id": "emergency",
+  "name": "أرقام مهمة",
+  "desc": "أرقام الطوارئ والأرقام المهمة.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/emergency.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/emergency-latest.apk",
+  "versionCode": 6,
+  "order": 31
+ },
+ {
+  "id": "dictionary",
+  "name": "قاموسي",
+  "desc": "قاموس عربي إنجليزي سريع.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/dictionary.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/dictionary-latest.apk",
+  "versionCode": 7,
+  "order": 32
+ },
+ {
+  "id": "words100",
+  "name": "١٠٠ كلمة",
+  "desc": "١٠٠ كلمة إنجليزي لكل يوم.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/words100.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 33
+ },
+ {
+  "id": "asmaa",
+  "name": "أسماء الله الحسنى",
+  "desc": "أسماء الله الحسنى مع المعاني.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/asmaa.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 34
+ },
+ {
+  "id": "prophets",
+  "name": "قصص الأنبياء",
+  "desc": "قصص الأنبياء من مصدر موثوق.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/prophets.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/prophets-latest.apk",
+  "versionCode": 2,
+  "order": 35
+ },
+ {
+  "id": "bedtime",
+  "name": "حكايات قبل النوم",
+  "desc": "حكايات قصيرة لأطفالك.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/bedtime.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 36
+ },
+ {
+  "id": "capitals",
+  "name": "عواصم وبلاد",
+  "desc": "اعرف عاصمة أي بلد.",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/capitals.png",
+  "apk_url": "",
+  "versionCode": 2,
+  "order": 37
+ },
+ {
+  "id": "letters",
+  "name": "حروفي",
+  "desc": "أصوات الحروف والكلمات للأطفال",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/letters.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/letters-latest.apk",
+  "versionCode": 4,
+  "order": 38
+ },
+ {
+  "id": "amthal",
+  "name": "الأمثال",
+  "desc": "أمثال وألغاز كلام بالعربي",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/amthal.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/amthal-latest.apk",
+  "versionCode": 2,
+  "order": 39
+ },
+ {
+  "id": "reading",
+  "name": "اقرأ معايا",
+  "desc": "تمارين قراءة للأطفال بالصوت",
+  "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/reading.png",
+  "apk_url": "https://games.arraf-aktr.workers.dev/dl/reading-latest.apk",
+  "versionCode": 4,
+  "order": 40
+ }
 ]
