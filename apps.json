@@ -5,6 +5,7 @@
   "desc": "أسئلة عربي وإنجليزي في تخصصات كتير، كل تخصص فيه مستويات، وأول مستوى ببلاش.\nالصوت جوّه البرنامج: ٢٨٩٦ مقطع (ساعتين و٤٤ دقيقة)، وقارئ بيقرا السؤال والإجابة بصوت الموبايل. ٤٧٫٣ ميجا، واللعب لوحدك شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/quiz.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/quiz-latest.apk",
+  "version": 131,
   "versionCode": 131,
   "order": 1
  },
@@ -14,6 +15,7 @@
   "desc": "تحدي مع صاحبك: نفس السؤال بيوصلكم الاتنين، واللي يجاوب صح الأول يشد الحبل ناحيته.\nبيقرا السؤال بصوت الموبايل، وفيه أصوات للصح والغلط. ٧٫٩ ميجا. الروم بينك وبين صاحبك محتاج نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/tug.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/tug-latest.apk",
+  "version": 16,
   "versionCode": 16,
   "order": 2
  },
@@ -23,6 +25,7 @@
   "desc": "اقلب الكروت ولاقي كل الأزواج في أقل عدد حركات، وكل مستوى بيزيد كروت.\nفيه صوت قصير للصح والغلط. ٤٨٦ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/memory.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/memory-latest.apk",
+  "version": 9,
   "versionCode": 9,
   "order": 5
  },
@@ -32,6 +35,7 @@
   "desc": "صورة حقيقية واضحة تطلعلك، واختار هي إيه من الاختيارات. ٣٦ صورة، وكل مستوى أصعب من اللي قبله.\nفيه صوت قصير للصح والغلط. ٣٫٧ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/photo.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/photo-latest.apk",
+  "version": 11,
   "versionCode": 11,
   "order": 6
  },
@@ -41,6 +45,7 @@
   "desc": "شخصية مشهورة بتطلعلك مع تلميحات، وانت تخمّن مين. ٢٤٤ صورة، ولكل شخصية ٣ تلميحات.\nفيه صوت قصير للصح والغلط. ٥٫٢ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/whoami.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/whoami-latest.apk",
+  "version": 19,
   "versionCode": 19,
   "order": 7
  },
@@ -50,6 +55,7 @@
   "desc": "فريقين على موبايل واحد: نفس السؤال للفريقين، واللي يجاوب أسرع يكسب.\nبيقرا السؤال بصوت الموبايل، وفيه أصوات للصح والغلط. ٥٤٢ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/family.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/family-latest.apk",
+  "version": 13,
   "versionCode": 13,
   "order": 8
  },
@@ -59,6 +65,7 @@
   "desc": "٦٠ ثانية تحل فيهم أكبر عدد من الجمع والطرح والضرب. الإجابات الأسرع بتفتح مستويات أصعب، وأعلى نتيجة بتتحفظ.\nبيقرا الأرقام بصوت الموبايل. ٦٫٧ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/math.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/math-latest.apk",
+  "version": 10,
   "versionCode": 10,
   "order": 9
  },
@@ -68,6 +75,7 @@
   "desc": "علم بيطلعلك، واختار البلد من أربع اختيارات. ١٩٦ علم، ونجوم بتتجمع ونتيجة في آخر الجولة.\nبيقرا الاسم بصوت الموبايل. ٧٫٠ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/flags.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/flags-latest.apk",
+  "version": 11,
   "versionCode": 11,
   "order": 10
  },
@@ -77,6 +85,7 @@
   "desc": "صورة تطلعلك، وكوّن اسمها من الحروف قبل ما الوقت يخلص. ٧٢ صورة من حاجات اليوم.\nبيقرا الكلمة بصوت الموبايل. ٩٫٦ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/words.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/words-latest.apk",
+  "version": 8,
   "versionCode": 8,
   "order": 11
  },
@@ -86,6 +95,7 @@
   "desc": "صوت حيوان بيتشغّل، واختار اسمه من الاختيارات. ٩ أصوات حيوانات جوّه البرنامج، وتسمعها تاني زي ما تحب.\n٦٫٧ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/sound.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/sound-latest.apk",
+  "version": 8,
   "versionCode": 8,
   "order": 12
  },
@@ -95,6 +105,7 @@
   "desc": "ألغاز كلامية بإجابة اختيار من متعدد، في جولات فيها السهل والصعب. تلعب لوحدك، أو تبعت لصاحبك كود يلعب بيه معاك.\n٣٠٩ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/riddles.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/riddles-latest.apk",
+  "version": 12,
   "versionCode": 12,
   "order": 13
  },
@@ -104,6 +115,7 @@
   "desc": "القرآن كامل جوّه البرنامج: ١١٤ سورة، ٣٠ ساعة تلاوة، والآية اللي بتتقرا بتتلوّن مع الصوت.\n٢١٦٫١ ميجا، مفيش نت ومفيش تحميل، ومن غير إعلانات.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/quran.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/quran-latest.apk",
+  "version": 9,
   "versionCode": 9,
   "order": 14
  },
@@ -113,6 +125,7 @@
   "desc": "الكتاب المقدس كامل جوّه البرنامج: ٦٦ سفر بخط مريح، ووضع ليلي، وخطة قراءة يومية.\nالنص كله متخزّن، لكن الصوت مش جوّه البرنامج: بيتجاب من النت وقت السماع. ٢٫٤ ميجا.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/bible.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/bible-latest.apk",
+  "version": 6,
   "versionCode": 6,
   "order": 15
  },
@@ -122,6 +135,7 @@
   "desc": "أذكار الصباح والمساء وبعد الصلاة: ٢٦٧ ذكر نصًّا، منهم ٤٦ بصوت مسجّل.\n١٥ دقيقة صوت جوّه البرنامج، مع عدّاد لكل ذكر وبحث وتكبير خط. ٣٫٦ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/hisn.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/hisn-latest.apk",
+  "version": 3,
   "versionCode": 3,
   "order": 16
  },
@@ -131,6 +145,7 @@
   "desc": "المزامير كلها جوّه البرنامج: ١٥٠ مزمور، ومعاها ١٠ صلوات، وقراءة يومية، وبحث، وحفظ للمزامير اللي بترجع لها.\n١٦٦ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/psalms.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/psalms-latest.apk",
+  "version": 2,
   "versionCode": 2,
   "order": 17
  },
@@ -140,6 +155,7 @@
   "desc": "فاتورة الكهرباء والغاز قبل ما تيجي: شرائح ورسوم ثابتة، وتقدر تغيّر الأسعار من الإعدادات لو شركتك غيّرتها.\n١٨٥ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/fatorty.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/fatorty-latest.apk",
+  "version": 3,
   "versionCode": 3,
   "order": 18
  },
@@ -149,6 +165,7 @@
   "desc": "صيانة العربية: تسجّل آخر صيانة والمسافة بينها وبين اللي بعدها، ويقولك فاضل كام. وتسجّل تكلفة كل صيانة وتشوف الإجمالي.\n١٩٣ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/arabeyti.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/arabeyti-latest.apk",
+  "version": 3,
   "versionCode": 3,
   "order": 19
  },
@@ -158,6 +175,7 @@
   "desc": "احسب مصاريف البنزين قبل ما تتحرك: المسافة واستهلاك عربيتك وسعر اللتر. وتحفظ مشاويرك المعتادة للمرة الجاية.\n١٨٩ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/benzine.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/benzine-latest.apk",
+  "version": 3,
   "versionCode": 3,
   "order": 20
  },
@@ -167,6 +185,7 @@
   "desc": "متابعة الحمل أسبوع بأسبوع: بيحسب إنت في أي أسبوع من آخر دورة، ويقولك بيحصل إيه في الأسبوع ده.\n١٨٩ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/pregnancy.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/pregnancy-latest.apk",
+  "version": 2,
   "versionCode": 2,
   "order": 21
  },
@@ -176,6 +195,7 @@
   "desc": "طول ووزن طفلك على رسم بياني، وكل قياس جنب اللي قبله.\n١٨٩ كيلو، وكل حاجة محفوظة على موبايلك، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/growth.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/growth-latest.apk",
+  "version": 3,
   "versionCode": 3,
   "order": 22
  },
@@ -185,6 +205,7 @@
   "desc": "تذكير الأدوية: تسجّل الدوا وجرعاته ومواعيدها، والموبايل ينبهك في كل ميعاد، وتعلّم كل جرعة خدتها النهارده وتتابع الباقي.\n١١٤ كيلو، شغال من غير نت، وصلاحيته الإشعارات بس، والبيانات على جهازك.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/dawaya.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/dawaya-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 23
  },
@@ -194,6 +215,7 @@
   "desc": "سجّل الضغط الانقباضي والانبساطي مع النبض والسكر، وتشوف الرسم ومتوسط آخر ٧ أيام، وكل قراءة بتتقيّم.\n١٢٦ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/pressure.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/pressure-latest.apk",
+  "version": 3,
   "versionCode": 3,
   "order": 24
  },
@@ -203,6 +225,7 @@
   "desc": "هدف شرب الماء اليومي بيتحسب من وزنك ونشاطك، ويفكرك على مدار اليوم. وتشوف آخر ٧ أيام والمتوسط.\n١١٤ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/water.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/water-latest.apk",
+  "version": 3,
   "versionCode": 3,
   "order": 25
  },
@@ -212,6 +235,7 @@
   "desc": "١٠ تمارين في البيت من غير أي أدوات، كل تمرين بخطواته وصوره، وفيه ٣ روتينات جاهزة: مبتدئ ٧ دقايق، متوسط ١٢ دقيقة، بطن وأرجل ١٠ دقايق.\nفيه صوت تنبيه بين التمارين. ١٠٦ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/workout.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/workout-latest.apk",
+  "version": 3,
   "versionCode": 3,
   "order": 26
  },
@@ -221,6 +245,7 @@
   "desc": "٤ طرق لحساب النسبة: نسبة من رقم، والتغيير بين رقمين، ودرجة من الإجمالي بتقديرها. والحل بيطلع خطوة بخطوة.\n١٣٨ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/percent.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/percent-latest.apk",
+  "version": 3,
   "versionCode": 3,
   "order": 27
  },
@@ -230,6 +255,7 @@
   "desc": "دفتر المدرس: تعمل فصول وتضيف طلبتك وتسجّل درجاتهم وحضورهم (حاضر، غائب، متأخر)، وهو يحسب المتوسطات.\n٣٣١ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/gradebook.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/gradebook-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 28
  },
@@ -239,6 +265,7 @@
   "desc": "وجّه الكاميرا على أي باركود أو QR ويقراه ويحفظه في السجل. بيقرا باركود المنتجات وCode 128 وEAN، وفيه فلاش ونسخ أو فتح الرابط.\n٥٧١ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/scan.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/scan-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 29
  },
@@ -248,6 +275,7 @@
   "desc": "ظبّط مقادير أي وصفة على عدد الأفراد اللي انت عايزه: وصفة لأربعة وانت عايزها لتمانية، ويقولك كل مكوّن بكام.\n٣١٩ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/kitchen.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/kitchen-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 30
  },
@@ -257,6 +285,7 @@
   "desc": "أرقام الطوارئ والمرافق والبنوك والمستشفيات والجهات الحكومية في مصر في مكان واحد، وجنب كل رقم زرار اتصال.\n٣٣١ كيلو. الأرقام جوّه البرنامج، والاتصال والروابط بس هما اللي بيحتاجوا شبكة.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/emergency.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/emergency-latest.apk",
+  "version": 6,
   "versionCode": 6,
   "order": 31
  },
@@ -266,6 +295,7 @@
   "desc": "قاموس عربي-إنجليزي: ٢٧ ألف كلمة عربي و٦٦ ألف إنجليزي جوّه البرنامج، وبينطق الكلمة بصوت الموبايل.\nالكلمة الواحدة بتتترجم من غير نت. الجملة الكاملة بتتترجم بالنت. ١٫٨ ميجا.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/dictionary.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/dictionary-latest.apk",
+  "version": 7,
   "versionCode": 7,
   "order": 32
  },
@@ -275,6 +305,7 @@
   "desc": "١٠٠ كلمة إنجليزي في جلسات قصيرة: تسمع الكلمة، وتقرا معناها، وبعدها اختبار سريع يثبّتها. وبيحفظ اللي اتعلمته.\n٣٨٢ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/words100.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/words100-latest.apk",
+  "version": 2,
   "versionCode": 2,
   "order": 33
  },
@@ -284,6 +315,7 @@
   "desc": "أسماء الله الحسنى التسعة والتسعين، كل اسم بمعناه وشرحه والأدلة عليه من القرآن والحديث، مع بحث بالاسم وحجم خط وظهور يناسبك.\n٤٠٦ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/asmaa.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/asmaa-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 34
  },
@@ -293,6 +325,7 @@
   "desc": "قصص الأنبياء من القرآن، كل قصة بآياتها: ٨٧٣ آية بصوت مشاري العفاسي.\n٤ ساعات تلاوة جوّه البرنامج، ٤٣٫٧ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/prophets.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/prophets-latest.apk",
+  "version": 3,
   "versionCode": 3,
   "order": 35
  },
@@ -302,6 +335,7 @@
   "desc": "١٩ حكاية من كليلة ودمنة بخط مريح ووضع ليلي، والموبايل يقدر يقراها بصوت عالي.\n٥١١ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/bedtime.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/bedtime-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 36
  },
@@ -311,6 +345,7 @@
   "desc": "بلد بيطلعلك، واختار عاصمتها من أربع اختيارات مع العلم. ١٩٥ بلد، ونقطة لكل إجابة صح ونتيجة في الآخر.\n٣٤٦ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/capitals.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/capitals-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 37
  },
@@ -320,6 +355,7 @@
   "desc": "حروفي: الطفل يسمع الحرف، ويشوف صورته، ويلعب ألعاب زي الحرف الناقص.\n٥٨٣ مقطع صوت جوّه البرنامج (٢٢ دقيقة) بصوت ست وبالفصحى. ١٠٫١ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/letters.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/letters-latest.apk",
+  "version": 4,
   "versionCode": 4,
   "order": 38
  },
@@ -329,6 +365,7 @@
   "desc": "أمثال شعبية وألغاز كلام: كمّل المثل أو اختار إجابة اللغز، وتجمع كوينز على كل إجابة صح، وتقدر تبعت لصاحبك كود يلعب بيه معاك.\n٢٦١ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/amthal.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/amthal-latest.apk",
+  "version": 4,
   "versionCode": 4,
   "order": 39
  },
@@ -338,6 +375,7 @@
   "desc": "تمارين قراءة للأطفال بالصوت: يسمع الحرف ويختار صورته، ويسمع الكلمة ويختار شكلها، ويسمع الجملة ويكمّلها.\n٤٢٨ مقطع صوت جوّه البرنامج (٢٦ دقيقة) بصوت أب وأم. ١٤٫٤ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/reading.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/reading-latest.apk",
+  "version": 5,
   "versionCode": 5,
   "order": 40
  },
@@ -347,6 +385,7 @@
   "desc": "أسئلة من تقييمات الوزارة ٢٠٢٦/٢٠٢٧ والإجابة الصح مع كل سؤال. ١١١٢ سؤال: إنجليزي لابتدائي ٤-٦ وإعدادي وثانوي ١-٢، وعربي لثانوي ١-٢ اختيار من متعدد وأسئلة مقالية بإجابتها.\nالبرنامج يقدر يقرا السؤال بصوت الموبايل. ١٢٩ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/questionbank.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/questionbank-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 41
  },
@@ -356,6 +395,7 @@
   "desc": "صافي الراتب: تدخل الأساسي والبدلات، ويحسب التأمينات والضريبة ويطلعلك الصافي وتفصيل كل خصم. الأرقام محدّثة لسنة ٢٠٢٦: حصة العامل ١١٪، أجر اشتراك من ٢٧٠٠ لـ١٦٧٠٠ جنيه، وشرائح قانون ٧ لسنة ٢٠٢٤.\n٨١ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/salary.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/salary-latest.apk",
+  "version": 20,
   "versionCode": 20,
   "order": 42
  },
@@ -365,6 +405,7 @@
   "desc": "سبحة إلكترونية: دايرة بتدوس عليها، وقايمة تسبيحات كل واحد بعدّاده وعدده المعتاد. العدّاد بيتحفظ لكل تسبيح لوحده، والشاشة بتفضل مفتوحة، وفيه اهتزاز وعدّاد للدورات.\n١٢١ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/tasbih.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/tasbih-latest.apk",
+  "version": 20,
   "versionCode": 20,
   "order": 42
  },
@@ -374,6 +415,7 @@
   "desc": "حاسبة الزكاة على المال والتجارة والذهب والفضة والزروع. الأنصبة جوّاها: ٨٥ جرام ذهب، و٥٩٥ جرام فضة، و٦٥٣ كجم زروع، والمقدار ٢٫٥٪ أو العُشر، والحساب بيطلع خطوة بخطوة.\n٩٧ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/zakat.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/zakat-latest.apk",
+  "version": 20,
   "versionCode": 20,
   "order": 43
  },
@@ -383,6 +425,7 @@
   "desc": "مواقيت الصلاة محسوبة فلكيًا حسب موقعك أو محافظتك، وبتتحدث لوحدها كل يوم. تنبيه قبل الأذان بـ١٠ دقايق وتنبيه وقت الصلاة، واتجاه القبلة بالدرجات، وتقويم هجري تقريبي.\n٨٩ كيلو. المواقيت بتتحسب على الموبايل من غير نت، والتنبيه بينبّه بنغمة المنبه بتاعتك.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/prayer.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/prayer-latest.apk",
+  "version": 20,
   "versionCode": 20,
   "order": 44
  },
@@ -392,6 +435,7 @@
   "desc": "جدول حصص المدرس: اسم الحصة أو الفصل، واليوم، والوقت، والقاعة. وتسجّل حضور وغياب كل فصل مع الإحصاء، وتنبيه قبل الحصة بالدقايق اللي تختارها، ومشاركة الجدول كصورة.\n٨٩ كيلو، شغال من غير نت. وتقدر تكتب الجدول بصوتك لو حزمة العربي متسطّبة على الموبايل.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/schedule.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/schedule-latest.apk",
+  "version": 20,
   "versionCode": 20,
   "order": 44
  },
@@ -401,6 +445,7 @@
   "desc": "مسبحة الصلاة: دايرة بتدوس عليها مع كل صلاة، والعدّاد بيتحفظ لكل صلاة لوحدها، والصلوات الأساسية مكتوبة جنبها.\n١٠٩ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/rosary.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/rosary-latest.apk",
+  "version": 20,
   "versionCode": 20,
   "order": 45
  },
@@ -410,6 +455,7 @@
   "desc": "٥٠ حكاية من الكتاب المقدس للأطفال: ٥٩٨ صورة، و٥٨ صفحة تلوين، وألغاز لكل حكاية، وزرار استماع بيشغّل الحكاية بصوت مسجّل.\nالصوت ٣ ساعات و٤ دقايق، بيتحمّل من النت وقت السماع؛ الحكايات والصور جوّه البرنامج. ٢٨٫١ ميجا.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/kidsbible.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/kidsbible-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 46
  },
@@ -419,6 +465,7 @@
   "desc": "كل برامج المتجر من مكان واحد: القرآن، والأذكار، والقصص، والأعلام، والألعاب، وحكايات الأطفال، والتلوين. اللي متخزّن جوّه الحقيبة بيفتح على طول، واللي مش موجود جواها بتفتحه من المتجر.\n٤٦ دقيقة صوت متخزّنة جوّاها (ما عدا الإنجيل، صوته بييجي من النت). ٦٤٫٢ ميجا، واللي جواها شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/hakiba.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/hakiba-latest.apk",
+  "version": 35,
   "versionCode": 35,
   "order": 47
  },
@@ -428,6 +475,7 @@
   "desc": "مزرعة صغيرة تبدأها من بذرة: تزرع وتسقي وتحصد، وتربي حيوانات، وتحوّل المحصول لمنتجات أحسن في المطبخ.\nفيه صوت جوّه البرنامج، وتقدر تقفله. ٢٦٦ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/farm.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/farm-latest.apk",
+  "version": 13,
   "versionCode": 13,
   "order": 48
  },
@@ -437,6 +485,7 @@
   "desc": "خط حلوان بكل محطاته في مشهد ثلاثي الأبعاد: تشوف المحطة الجاية، وتفتح الأبواب، وتتابع الركاب طالعين ونازلين.\nصوت القطر جوّه البرنامج. ١٫٧ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/metro.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/metro-latest.apk",
+  "version": 10,
   "versionCode": 10,
   "order": 49
  },
@@ -446,6 +495,7 @@
   "desc": "الصورة بتتقطّع وتركّبها تاني، وكل مستوى بيزيد القطع. ٨ صور جوّه البرنامج.\nفيه صوت قصير للصح والغلط. ١٫٧ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/puzzle.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/puzzle-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 50
  },
@@ -455,6 +505,7 @@
   "desc": "صورتين جنب بعض ولاقي الفرق بينهم قبل ما الوقت يخلص. ١٢ صورة جوّه البرنامج.\nفيه صوت قصير للصح والغلط. ٢٫٠ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/spot.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/spot-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 51
  },
@@ -464,6 +515,7 @@
   "desc": "اختار الأشكال اللي تعجبك، والرقم بيبان كبير والبرنامج بيقوله بصوت عالي مع كل واحدة تدوس عليها، والاسم بالعربي مكتوب تحت الرقم.\n٨٣٩ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/count.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/count-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 52
  },
@@ -473,6 +525,7 @@
   "desc": "مكالمة وهمية بالطريقة اللي تحبها: تختار مين المتصل وإمتى، والموبايل يرن في الوقت ده بالاسم اللي كتبته، وبصوت بيقرا الرسالة اللي كتبتها.\n٧٣٧ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/fakecall.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/fakecall-latest.apk",
+  "version": 3,
   "versionCode": 3,
   "order": 53
  },
@@ -482,6 +535,7 @@
   "desc": "الأجبية كاملة: صلوات الساعات السبع، كل ساعة بفقراتها، وعلامة «تمت القراءة» تعرف منها إنت وقفت فين، وتكبير خط ووضع ليلي.\n١٠ مقاطع صوت جوّه البرنامج. ١١٨ كيلو، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/agpeya.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/agpeya-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 54
  },
@@ -491,6 +545,7 @@
   "desc": "٢٠ قصة أنبياء للأطفال، كل قصة مقسومة أجزاء قصيرة: ١٩١ مقطع صوت جوّه البرنامج.\nساعة و٣٩ دقيقة صوت، تشغّل القصة وتقفل الشاشة وهي مكمّلة. ١٩٫٢ ميجا، شغال من غير نت.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/prophetskids.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/prophetskids-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 55
  },
@@ -500,6 +555,7 @@
   "desc": "١٥ صوت نوم وهدوء جوّه البرنامج، تخلط اللي يعجبك بسلايدر لكل صوت، وفيه ميكسات جاهزة ومؤقت نوم.\n١٤ دقيقة صوت، ٥٫٤ ميجا، شغال من غير نت والشاشة مقفولة.",
   "icon_url": "https://games.arraf-aktr.workers.dev/store/icon/naam.png",
   "apk_url": "https://games.arraf-aktr.workers.dev/dl/naam-latest.apk",
+  "version": 1,
   "versionCode": 1,
   "order": 56
  }
